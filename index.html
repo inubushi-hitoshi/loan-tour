@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOAN TOUR | Beyond the Stereotype — Hanoi Uncharted Expeditions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            display: ['"Montserrat"', '"Noto Sans JP"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0D1311',
+              card: '#161F1C',
+              accent: '#F97316', // Adventure Amber/Orange
+              accentHover: '#EA580C',
+              muted: '#94A3B8'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(to bottom, rgba(13, 19, 17, 0.45), rgba(13, 19, 17, 0.95)),
+        url('https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 w-full z-50 bg-brand-dark/85 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded bg-brand-accent flex items-center justify-center font-display font-black text-brand-dark text-xl tracking-tighter group-hover:scale-105 transition">L</span>
+        <div>
+          <span class="font-display font-black text-xl tracking-wider text-white block leading-none">LOAN TOUR</span>
+          <span class="text-[10px] tracking-[0.2em] text-brand-accent uppercase font-semibold">Hanoi Uncharted</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#philosophy" class="hover:text-brand-accent transition">コンセプト</a>
+        <a href="#expeditions" class="hover:text-brand-accent transition">ツアー一覧</a>
+        <a href="#difference" class="hover:text-brand-accent transition">選ばれる理由</a>
+        <a href="#contact" class="px-5 py-2.5 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold transition">
+          カスタム相談・予約
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-300 hover:text-white">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-white/10 px-6 py-4 space-y-3">
+      <a href="#philosophy" class="block py-2 text-slate-200 hover:text-brand-accent">コンセプト</a>
+      <a href="#expeditions" class="block py-2 text-slate-200 hover:text-brand-accent">ツアー一覧</a>
+      <a href="#difference" class="block py-2 text-slate-200 hover:text-brand-accent">選ばれる理由</a>
+      <a href="#contact" class="block py-2 text-brand-accent font-bold">カスタム相談・予約</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="max-w-3xl">
+        <p class="inline-block px-3 py-1 mb-6 text-xs font-display font-bold tracking-[0.25em] uppercase bg-brand-accent/20 text-brand-accent border border-brand-accent/40 rounded">
+          HANOI DAY TRIPS & OVERNIGHT EXPEDITIONS
+        </p>
+        <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-[1.12] mb-6">
+          ガイドブックの、<br/>
+          <span class="text-brand-accent">その先</span>のベトナムへ。
+        </h1>
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-10 max-w-2xl">
+          大型バスで巡る定番の観光地はここにはありません。LOAN TOURは、ハノイを拠点に日帰り〜1泊2日でアクセスできる「まだ観光化されていない秘境」と「本物のローカルの暮らし」へ案内する少人数制アドベンチャーツアーです。
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#expeditions" class="px-8 py-4 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold text-center tracking-wide transition shadow-lg shadow-brand-accent/25">
+            ツアーを探す（日帰り / 1泊2日）
+          </a>
+          <a href="#philosophy" class="px-8 py-4 rounded bg-white/10 hover:bg-white/15 backdrop-blur text-white font-semibold text-center border border-white/20 transition">
+            私たちのこだわり
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section id="philosophy" class="py-24 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-14 items-center">
+        <div>
+          <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-3">NOT A STEREOTYPE TOUR</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight mb-6">
+            「お決まりのコース」を壊す、<br/>1日〜2日間の濃密な没入体験。
+          </h2>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            ハノイ滞在の限られた週末や数日間でも、少し視点を変えて足を伸ばすだけで、雲海を見下ろす山岳民族の尾根や、観光客が一人もいないカルスト地形の渓谷、地元民しか知らない深夜の路地裏に出会えます。
+          </p>
+          <p class="text-slate-400 leading-relaxed mb-8">
+            お土産屋への立ち寄りや旗振りガイドの案内は一切なし。現地の地形と文化を知り尽くしたローカルクルーが、あなたの好奇心に合わせたリアルな旅を設計します。
+          </p>
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10">
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">1–2 Days</p>
+              <p class="text-xs text-slate-400 mt-1">ハノイ発着・短期集中型</p>
+            </div>
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">Max 6</p>
+              <p class="text-xs text-slate-400 mt-1">少人数・プライベート催行</p>
+            </div>
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">0%</p>
+              <p class="text-xs text-slate-400 mt-1">定番土産店への強制立ち寄り</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&w=1000&q=80" alt="Northern Vietnam Mountains" class="rounded-lg shadow-2xl object-cover h-[440px] w-full border border-white/10" />
+          <div class="absolute -bottom-6 -left-6 bg-brand-card p-6 rounded-lg border border-white/10 shadow-xl hidden sm:block max-w-xs">
+            <p class="text-xs text-brand-accent font-bold uppercase tracking-wider mb-1">LOCAL INSIGHT</p>
+            <p class="text-sm text-slate-200 font-medium">「観光地化された場所ではなく、本当に自分が友人を連れて行きたい場所だけを選びました。」</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expeditions / Tours Section -->
+  <section id="expeditions" class="py-24 bg-black/30 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">CURATED EXPEDITIONS</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white">厳選アドベンチャーツアー（サンプル）</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="filter-buttons">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded text-xs font-bold bg-brand-accent text-white transition">すべて</button>
+          <button data-filter="day" class="filter-btn px-4 py-2 rounded text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-white/10 transition">日帰り (1 Day)</button>
+          <button data-filter="overnight" class="filter-btn px-4 py-2 rounded text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-white/10 transition">1泊2日 (2 Days)</button>
+        </div>
+      </div>
+
+      <!-- Tour Cards Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="tour-grid">
+        <!-- Card 1 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="overnight">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80" alt="Ta Xua Cloud Hunting" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-brand-accent text-xs font-bold border border-brand-accent/30">1泊2日 / OVERNIGHT</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>山岳トレッキング</span>
+                <span>•</span>
+                <span>ソンラ省タースア</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                天空の尾根「恐竜の背」雲海ハント＆モン族の村ステイ
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                ハノイから北西へ約5時間。観光客の少ない山岳地帯で満天の星空と早朝の雲海を体感し、地元民家の囲炉裏を囲む1泊2日。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">参考料金（1名）</span>
+              <span class="font-display font-bold text-lg text-white">$165〜</span>
+            </div>
+            <button onclick="openModal('taxua')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程を見る →
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="day">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=800&q=80" alt="Backroad Cycling & Village" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-emerald-400 text-xs font-bold border border-emerald-400/30">日帰り / DAY TRIP</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>未舗装路＆工芸村</span>
+                <span>•</span>
+                <span>ハノイ郊外・紅河デルタ</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                観光バスが行かない紅河中洲の迷宮と古民家職人訪問
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                ハノイ中心部からわずか40分。渡し船で渡る中洲のバナナ畑と、数百年続く伝統工芸の工房をローカルバイクまたは四駆で巡る1日。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">参考料金（1名）</span>
+              <span class="font-display font-bold text-lg text-white">$85〜</span>
+            </div>
+            <button onclick="openModal('redriver')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程を見る →
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="overnight">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80" alt="Bac Son Valley" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-brand-accent text-xs font-bold border border-brand-accent/30">1泊2日 / OVERNIGHT</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>秘境カルスト＆高床式住居</span>
+                <span>•</span>
+                <span>ランソン省バクソン渓谷</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                陸の孤島バクソン渓谷・絶景パノラマ登山とタイ族ホームステイ
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                四方をカルストの山々に囲まれた盆地へ。観光化されていないタイ族の伝統的な高床式木造建築に泊まり、朝の霧に包まれる田園を望む旅。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">参考料金（1名）</span>
+              <span class="font-display font-bold text-lg text-white">$150〜</span>
+            </div>
+            <button onclick="openModal('bacson')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程を見る →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us / Difference Section -->
+  <section id="difference" class="py-24 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">WHY LOAN TOUR</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white">一般的なハノイ発ツアーとの違い</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">01</div>
+          <h3 class="text-lg font-bold text-white mb-3">脱・観光ルート設計</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            ハロン湾やニンビンの定番コースではなく、現地スタッフ自身が実際に足を運んで開拓した「まだ無名の絶景・文化体験」だけをルート化しています。
+          </p>
+        </div>
+
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">02</div>
+          <h3 class="text-lg font-bold text-white mb-3">1名〜少人数での柔軟な行程</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            「途中で気になったローカル食堂に入りたい」「写真撮影の時間を長めに取りたい」など、大型団体ツアーでは不可能な自由度を確保します。
+          </p>
+        </div>
+
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">03</div>
+          <h3 class="text-lg font-bold text-white mb-3">日本語・英語での密なサポート</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            ディープなローカルエリアでも言語の壁や安全面の不安なく没入できるよう、事前の装備案内から当日の通訳・移動まで一貫してサポートします。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Custom Inquiry Section -->
+  <section id="contact" class="py-24 bg-brand-card/60 border-t border-white/10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">PLAN YOUR EXPEDITION</span>
+        <h2 class="text-3xl font-black text-white mb-3">お問い合わせ・オーダーメイド相談</h2>
+        <p class="text-sm text-slate-400">
+          希望の日程・興味のあるテーマ（山岳、ローカル食、写真撮影、バイク旅など）をお知らせください。ハノイ発着のオリジナル行程をご提案します。
+        </p>
+      </div>
+
+      <form id="inquiry-form" class="space-y-5 bg-brand-dark p-8 rounded-xl border border-white/10">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">お名前 *</label>
+            <input type="text" required placeholder="山田 太郎" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">メールアドレス *</label>
+            <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">希望日数</label>
+            <select class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent">
+              <option>日帰り（1 Day）</option>
+              <option>1泊2日（Overnight）</option>
+              <option>その他・相談して決めたい</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">参加予定人数</label>
+            <input type="text" placeholder="例：2名（大人2）" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 uppercase mb-2">興味のある体験・ご希望</label>
+          <textarea rows="4" placeholder="例：定番の観光地には行きたくない。山間部の村に泊まってローカル料理を食べたい、など" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-4 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold tracking-wide transition">
+          この内容で相談する（モック送信）
+        </button>
+        <p id="form-feedback" class="hidden text-center text-sm text-emerald-400 font-medium pt-2">
+          ※これはGitHub Pages用のモック画面です。実際の送信機能はバックエンド連携後に有効になります。
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 border-t border-white/10 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-display font-bold text-slate-300 tracking-wider mb-2">LOAN TOUR — HANOI, VIETNAM</p>
+      <p>&copy; 2026 Loan Tour. All Rights Reserved. (Prototype Mockup)</p>
+    </div>
+  </footer>
+
+  <!-- Tour Detail Modal -->
+  <div id="tour-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-brand-card border border-white/15 rounded-xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <span id="modal-badge" class="text-xs font-bold text-brand-accent uppercase tracking-wider"></span>
+      <h3 id="modal-title" class="text-2xl font-black text-white mt-1 mb-4"></h3>
+      <div id="modal-body" class="text-sm text-slate-300 space-y-3 leading-relaxed mb-6"></div>
+      <div class="flex justify-end gap-3">
+        <button onclick="closeModal()" class="px-4 py-2 rounded bg-white/10 text-slate-300 text-xs font-bold hover:text-white">閉じる</button>
+        <a href="#contact" onclick="closeModal()" class="px-5 py-2 rounded bg-brand-accent text-white text-xs font-bold hover:bg-brand-accentHover">このツアーを相談する</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const tourCards = document.querySelectorAll('.tour-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-brand-accent', 'text-white');
+          b.classList.add('bg-brand-card', 'text-slate-300');
+        });
+        btn.classList.add('bg-brand-accent', 'text-white');
+        btn.classList.remove('bg-brand-card', 'text-slate-300');
+
+        const filter = btn.dataset.filter;
+        tourCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Tour details data (Dummy)
+    const tourDetails = {
+      taxua: {
+        badge: '1泊2日 / OVERNIGHT EXPEDITION',
+        title: '天空の尾根「恐竜の背」雲海ハント＆モン族の村ステイ',
+        body: `
+          <p><strong>【1日目】</strong> 06:30 ハノイ発（専用車）→ 山岳ルートを経てタースア到着 → 稜線トレッキング＆サンセット鑑賞 → モン族のゲストハウス泊（郷土料理と地酒の夕食）。</p>
+          <p><strong>【2日目】</strong> 05:00 夜明け前の「恐竜の背（Sống Lưng Khủng Long）」へ移動し雲海鑑賞 → 地元市場散策 → 18:30 ハノイ帰着。</p>
+          <p class="text-xs text-slate-400 pt-2">※天候により雲海の発生率は変動します。防寒着・トレッキングシューズ推奨。</p>
+        `
+      },
+      redriver: {
+        badge: '日帰り / DAY TRIP',
+        title: '観光バスが行かない紅河中洲の迷宮と古民家職人訪問',
+        body: `
+          <p><strong>【スケジュール例】</strong> 08:30 ハノイ旧市街集合 → ローカルフェリーで紅河の中洲へ → 未舗装路の農道探索＆旬のフルーツ収穫体験 → 築100年超の古民家で家庭料理ランチ → 伝統漆器・陶芸の非公開工房見学 → 16:30 ハノイ帰着。</p>
+          <p class="text-xs text-slate-400 pt-2">※移動手段はバイク（ドライバー後ろ乗り）または四輪車から選択可能です。</p>
+        `
+      },
+      bacson: {
+        badge: '1泊2日 / OVERNIGHT EXPEDITION',
+        title: '陸の孤島バクソン渓谷・絶景パノラマ登山とタイ族ホームステイ',
+        body: `
+          <p><strong>【1日目】</strong> 07:00 ハノイ発 → ランソン省バクソン渓谷へ → 伝統的な高床式木造家屋にチェックイン → 夕暮れのナーレイ山頂（標高約600mの階段登山）から盆地を一望。</p>
+          <p><strong>【2日目】</strong> 朝霧の田園サイクリング → 渓谷の鍾乳洞・秘境水源散策 → 17:30 ハノイ帰着。</p>
+        `
+      }
+    };
+
+    function openModal(key) {
+      const data = tourDetails[key];
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-body').innerHTML = data.body;
+      document.getElementById('tour-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('tour-modal').classList.add('hidden');
+    }
+
+    // Mock form submission
+    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('form-feedback').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOAN TOUR | Beyond the Stereotype — Hanoi Uncharted & Tailor-Made Expeditions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            display: ['"Montserrat"', '"Noto Sans JP"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0D1311',
+              card: '#161F1C',
+              surface: '#1D2824',
+              accent: '#F97316',
+              accentHover: '#EA580C',
+              gold: '#D97706',
+              muted: '#94A3B8'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(to bottom, rgba(13, 19, 17, 0.5), rgba(13, 19, 17, 0.96)),
+        url('https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 w-full z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded bg-brand-accent flex items-center justify-center font-display font-black text-brand-dark text-xl tracking-tighter group-hover:scale-105 transition">L</span>
+        <div>
+          <span class="font-display font-black text-xl tracking-wider text-white block leading-none">LOAN TOUR</span>
+          <span class="text-[10px] tracking-[0.2em] text-brand-accent uppercase font-semibold">Hanoi Uncharted & Custom</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#philosophy" class="hover:text-brand-accent transition">コンセプト</a>
+        <a href="#tailored" class="hover:text-brand-accent transition">オーダーメイド・法人接待</a>
+        <a href="#expeditions" class="hover:text-brand-accent transition">ツアー例</a>
+        <a href="#difference" class="hover:text-brand-accent transition">選ばれる理由</a>
+        <a href="#contact" class="px-5 py-2.5 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold transition">
+          行程作成・相談する
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-300 hover:text-white" aria-label="メニューを開く">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-white/10 px-6 py-4 space-y-3">
+      <a href="#philosophy" class="block py-2 text-slate-200 hover:text-brand-accent">コンセプト</a>
+      <a href="#tailored" class="block py-2 text-slate-200 hover:text-brand-accent">オーダーメイド・法人接待</a>
+      <a href="#expeditions" class="block py-2 text-slate-200 hover:text-brand-accent">ツアー例</a>
+      <a href="#difference" class="block py-2 text-slate-200 hover:text-brand-accent">選ばれる理由</a>
+      <a href="#contact" class="block py-2 text-brand-accent font-bold">行程作成・相談する</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="max-w-3xl">
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="px-3 py-1 text-xs font-display font-bold tracking-[0.18em] uppercase bg-brand-accent/20 text-brand-accent border border-brand-accent/40 rounded">
+            HANOI DAY TRIPS & 1-2 NIGHTS
+          </span>
+          <span class="px-3 py-1 text-xs font-bold tracking-wider bg-white/10 text-slate-200 border border-white/20 rounded">
+            完全オーダーメイド・社員旅行・VIP接待対応
+          </span>
+        </div>
+
+        <h1 class="font-display font-black text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-[1.12] mb-6">
+          型にはまらない、<br/>
+          <span class="text-brand-accent">記憶に残る</span>ハノイ発の旅。
+        </h1>
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-10 max-w-2xl">
+          大型バスで巡る定番観光とは一線を画す、ハノイ発着・日帰り〜1泊2日の非ステレオタイプな体験ツアー。個人での秘境探索から、ご要望に合わせた完全オリジナル行程の作成、社員旅行、日本からのお客様の特別な接待アテンドまで柔軟に設計します。
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#contact" class="px-8 py-4 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold text-center tracking-wide transition shadow-lg shadow-brand-accent/25">
+            オリジナル行程を相談する
+          </a>
+          <a href="#expeditions" class="px-8 py-4 rounded bg-white/10 hover:bg-white/15 backdrop-blur text-white font-semibold text-center border border-white/20 transition">
+            ツアーモデルを見る
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section id="philosophy" class="py-24 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-14 items-center">
+        <div>
+          <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-3">NOT A STEREOTYPE TOUR</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white leading-tight mb-6">
+            「お決まりのコース」を壊し、<br/>目的と好奇心に合わせた体験を。
+          </h2>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            ハノイ滞在の限られた1日〜2日間でも、少し視点を変えて足を伸ばすだけで、雲海を見下ろす山岳民族の尾根、観光客のいないカルスト渓谷、ローカルの息遣いが残る古民家や裏路地など、まだ知られていないベトナムに出会えます。
+          </p>
+          <p class="text-slate-400 leading-relaxed mb-8">
+            パッケージの押し売りや定番土産店への立ち寄りは一切なし。お客様の「こんな体験がしたい」「大切なゲストを驚かせたい」というご要望からゼロベースでルートを組み上げます。
+          </p>
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10">
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">1–2 Days</p>
+              <p class="text-xs text-slate-400 mt-1">ハノイ発着・日帰り〜1泊2日</p>
+            </div>
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">100%</p>
+              <p class="text-xs text-slate-400 mt-1">要望に応じたカスタム設計</p>
+            </div>
+            <div>
+              <p class="font-display font-black text-2xl sm:text-3xl text-brand-accent">B2B / VIP</p>
+              <p class="text-xs text-slate-400 mt-1">社員旅行・日本顧客の接待対応</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&w=1000&q=80" alt="Northern Vietnam Mountains" class="rounded-lg shadow-2xl object-cover h-[440px] w-full border border-white/10" />
+          <div class="absolute -bottom-6 -left-6 bg-brand-card p-6 rounded-lg border border-white/10 shadow-xl hidden sm:block max-w-xs">
+            <p class="text-xs text-brand-accent font-bold uppercase tracking-wider mb-1">BESPOKE DESIGN</p>
+            <p class="text-sm text-slate-200 font-medium">「普通の観光では満足できない方へ。現地のリアルと快適さを両立した唯一無二の行程を作ります。」</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tailored & Corporate Section (New) -->
+  <section id="tailored" class="py-24 bg-brand-card/40 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">TAILOR-MADE & CORPORATE</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white mb-4">ご要望に応じた3つのカスタムスタイル</h2>
+        <p class="text-slate-400 text-sm sm:text-base">
+          既成プランへの参加だけでなく、目的・人数・ご予算・体力レベルに合わせて完全オーダーメイドの旅程を作成いたします。
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Style 1: Original Custom -->
+        <div class="bg-brand-dark p-8 rounded-xl border border-white/10 hover:border-brand-accent/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded bg-brand-accent/15 text-brand-accent text-xs font-bold">01 / ORIGINAL</span>
+              <span class="text-xs text-slate-400">1名〜グループ</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">完全オリジナルツアー作成</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6">
+              「写真撮影に没頭したい」「ローカル食だけを食べ歩きたい」「観光地化されていない山岳村に行きたい」など、興味・テーマをヒアリングし、ハノイ発の日帰り〜1泊2日プランをゼロから構築します。
+            </p>
+          </div>
+          <ul class="text-xs text-slate-300 space-y-2 pt-4 border-t border-white/10">
+            <li>・出発時間・立ち寄り先の自由カスタマイズ</li>
+            <li>・専用車／バイク／ローカル船などの柔軟な手配</li>
+            <li>・現地事情に精通したガイド同行</li>
+          </ul>
+        </div>
+
+        <!-- Style 2: Company Trip -->
+        <div class="bg-brand-dark p-8 rounded-xl border border-white/10 hover:border-brand-accent/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded bg-emerald-500/15 text-emerald-400 text-xs font-bold">02 / TEAM & RETREAT</span>
+              <span class="text-xs text-slate-400">法人・団体様向け</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">社員旅行・チームビルディング</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6">
+              ベトナム駐在員・ローカルスタッフ合同の社員旅行やオフサイトミーティングに対応。単なる宴会旅行ではなく、自然の中でのアクティビティや貸切ロッジでのBBQなど一体感を生む体験を企画します。
+            </p>
+          </div>
+          <ul class="text-xs text-slate-300 space-y-2 pt-4 border-t border-white/10">
+            <li>・日帰り〜1泊2日の貸切バス・宿泊施設一括手配</li>
+            <li>・日越スタッフ双方が楽しめる体験コンテンツ企画</li>
+            <li>・ご予算・人数規模に応じた柔軟な見積作成</li>
+          </ul>
+        </div>
+
+        <!-- Style 3: VIP / Client Hosting -->
+        <div class="bg-brand-dark p-8 rounded-xl border border-brand-accent/30 hover:border-brand-accent transition flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded bg-amber-500/20 text-amber-400 text-xs font-bold">03 / VIP & HOSPITALITY</span>
+              <span class="text-xs text-slate-400">ビジネス接待・アテンド</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">日本からのお客様・接待ツアー</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6">
+              日本から出張・来訪される取引先様や役員様への特別なアテンドに対応。「ハロン湾には既に行ったことがある」というゲストにも満足いただける、洗練された秘境体験・上質な食事・快適車両を手配します。
+            </p>
+          </div>
+          <ul class="text-xs text-slate-300 space-y-2 pt-4 border-t border-white/10">
+            <li>・空港送迎・ホテル発着のドアツードア対応</li>
+            <li>・日本語対応スタッフ・質の高い専用車両の確保</li>
+            <li>・接待の趣旨に合わせた食事場所・時間厳守の進行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expeditions / Tours Section -->
+  <section id="expeditions" class="py-24 bg-black/30 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">SAMPLE EXPEDITIONS</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-white">ツアーモデル例（ベースプラン）</h2>
+          <p class="text-xs text-slate-400 mt-2">※以下はベースとなるモデルコースです。すべてご要望に応じてアレンジ可能です。</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="filter-buttons">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded text-xs font-bold bg-brand-accent text-white transition">すべて</button>
+          <button data-filter="day" class="filter-btn px-4 py-2 rounded text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-white/10 transition">日帰り (1 Day)</button>
+          <button data-filter="overnight" class="filter-btn px-4 py-2 rounded text-xs font-bold bg-brand-card text-slate-300 hover:text-white border border-white/10 transition">1泊2日 (2 Days)</button>
+        </div>
+      </div>
+
+      <!-- Tour Cards Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="tour-grid">
+        <!-- Card 1 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="overnight">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80" alt="Ta Xua Cloud Hunting" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-brand-accent text-xs font-bold border border-brand-accent/30">1泊2日 / OVERNIGHT</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>山岳トレッキング・秘境</span>
+                <span>•</span>
+                <span>ソンラ省タースア</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                天空の尾根「恐竜の背」雲海ハント＆モン族の村ステイ
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                ハノイから北西へ。観光客の少ない山岳地帯で満天の星空と早朝の雲海を体感し、地元民家の囲炉裏や秘境ロッジを味わう1泊2日。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">カスタムベース</span>
+              <span class="font-display font-bold text-sm text-white">人数・車両によりお見積り</span>
+            </div>
+            <button onclick="openModal('taxua')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程例を見る →
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="day">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=800&q=80" alt="Backroad & Craft Village" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-emerald-400 text-xs font-bold border border-emerald-400/30">日帰り / DAY TRIP</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>接待・文化体験にも人気</span>
+                <span>•</span>
+                <span>ハノイ郊外・紅河デルタ</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                観光バスが行かない紅河中洲の迷宮と古民家職人訪問
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                ハノイ中心部から約40分。渡し船で渡る中洲の農村風景と、数百年続く伝統工芸の非公開工房・古民家ランチを巡る特別な1日。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">カスタムベース</span>
+              <span class="font-display font-bold text-sm text-white">人数・車両によりお見積り</span>
+            </div>
+            <button onclick="openModal('redriver')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程例を見る →
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="tour-card bg-brand-card rounded-xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-brand-accent/50 transition group" data-category="overnight">
+          <div>
+            <div class="relative h-60 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80" alt="Bac Son Valley" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-brand-dark/90 text-brand-accent text-xs font-bold border border-brand-accent/30">1泊2日 / OVERNIGHT</span>
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 text-xs text-slate-400 mb-2">
+                <span>社員旅行・絶景カルスト</span>
+                <span>•</span>
+                <span>ランソン省バクソン渓谷</span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-accent transition">
+                陸の孤島バクソン渓谷・絶景パノラマと貸切高床式ステイ
+              </h3>
+              <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                四方をカルストの山々に囲まれた秘境盆地へ。伝統的な高床式木造建築での滞在や貸切BBQ、朝霧に包まれる田園サイクリングを堪能。
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] text-slate-400 block">カスタムベース</span>
+              <span class="font-display font-bold text-sm text-white">人数・車両によりお見積り</span>
+            </div>
+            <button onclick="openModal('bacson')" class="px-4 py-2 rounded bg-white/10 hover:bg-brand-accent text-white text-xs font-bold transition">
+              行程例を見る →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us / Difference Section -->
+  <section id="difference" class="py-24 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">WHY LOAN TOUR</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-white">LOAN TOURが選ばれる理由</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">01</div>
+          <h3 class="text-lg font-bold text-white mb-3">脱・ステレオタイプな独自ルート</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            ハロン湾やニンビンの定番コースだけでなく、現地クルーが実際に足を運んで開拓した「まだ無名の絶景・ローカル文化」を組み込み、ベトナムリピーターにも新鮮な驚きを提供します。
+          </p>
+        </div>
+
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">02</div>
+          <h3 class="text-lg font-bold text-white mb-3">接待・社員旅行の緻密なアレンジ力</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            「ハードすぎない秘境体験にしたい」「移動車両のグレードを上げたい」「夜は貸切で懇親会をしたい」など、ビジネス接待や社員旅行特有の細かな条件にも柔軟に対応します。
+          </p>
+        </div>
+
+        <div class="bg-brand-card p-8 rounded-xl border border-white/10">
+          <div class="w-12 h-12 rounded-lg bg-brand-accent/15 text-brand-accent flex items-center justify-center font-display font-black text-xl mb-6">03</div>
+          <h3 class="text-lg font-bold text-white mb-3">日本語でのスムーズな事前設計・同行</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            事前のルート打ち合わせから当日のアテンド・通訳まで日本語で完結。土地勘のない日本からのゲストをお迎えする幹事様・ご担当者様の負担を最小限に抑えます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Custom Inquiry Section -->
+  <section id="contact" class="py-24 bg-brand-card/60 border-t border-white/10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-brand-accent font-display font-bold text-xs tracking-[0.25em] uppercase block mb-2">PLAN YOUR EXPEDITION</span>
+        <h2 class="text-3xl font-black text-white mb-3">オリジナル行程作成・お問い合わせ</h2>
+        <p class="text-sm text-slate-400">
+          個人旅行・社員旅行・日本からのお客様の接待など、目的とご希望をお知らせください。ハノイ発着のオーダーメイドプランをご提案します。
+        </p>
+      </div>
+
+      <form id="inquiry-form" class="space-y-5 bg-brand-dark p-8 rounded-xl border border-white/10">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">お名前 / 会社名 *</label>
+            <input type="text" required placeholder="山田 太郎 / 株式会社〇〇" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">メールアドレス *</label>
+            <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-5">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">ご利用目的</label>
+            <select class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent">
+              <option>個人・グループ旅行</option>
+              <option>日本からのお客様の接待</option>
+              <option>社員旅行・チームイベント</option>
+              <option>その他・視察など</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">希望日数</label>
+            <select class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent">
+              <option>日帰り（1 Day）</option>
+              <option>1泊2日（Overnight）</option>
+              <option>日程・日数から相談したい</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 uppercase mb-2">参加予定人数</label>
+            <input type="text" placeholder="例：4名 / 社員15名" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 uppercase mb-2">ご希望のテーマ・ご要望</label>
+          <textarea rows="4" placeholder="例：日本から役員が来るので、定番のハロン湾ではなく1泊2日で記憶に残る秘境と美味しいローカル食を案内したい（快適車両希望）" class="w-full px-4 py-3 rounded bg-brand-card border border-white/10 text-white text-sm focus:outline-none focus:border-brand-accent"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-4 rounded bg-brand-accent hover:bg-brand-accentHover text-white font-bold tracking-wide transition">
+          この内容で相談する（モック送信）
+        </button>
+        <p id="form-feedback" class="hidden text-center text-sm text-emerald-400 font-medium pt-2">
+          ※これはGitHub Pages用のモック画面です。実際の送信機能はバックエンド連携後に有効になります。
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 border-t border-white/10 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="font-display font-bold text-slate-300 tracking-wider mb-2">LOAN TOUR — HANOI, VIETNAM</p>
+      <p>&copy; 2026 Loan Tour. All Rights Reserved. (Prototype Mockup)</p>
+    </div>
+  </footer>
+
+  <!-- Tour Detail Modal -->
+  <div id="tour-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-brand-card border border-white/15 rounded-xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white" aria-label="閉じる">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <span id="modal-badge" class="text-xs font-bold text-brand-accent uppercase tracking-wider"></span>
+      <h3 id="modal-title" class="text-2xl font-black text-white mt-1 mb-4"></h3>
+      <div id="modal-body" class="text-sm text-slate-300 space-y-3 leading-relaxed mb-6"></div>
+      <div class="flex justify-end gap-3">
+        <button onclick="closeModal()" class="px-4 py-2 rounded bg-white/10 text-slate-300 text-xs font-bold hover:text-white">閉じる</button>
+        <a href="#contact" onclick="closeModal()" class="px-5 py-2 rounded bg-brand-accent text-white text-xs font-bold hover:bg-brand-accentHover">このコースをベースに相談する</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const tourCards = document.querySelectorAll('.tour-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-brand-accent', 'text-white');
+          b.classList.add('bg-brand-card', 'text-slate-300');
+        });
+        btn.classList.add('bg-brand-accent', 'text-white');
+        btn.classList.remove('bg-brand-card', 'text-slate-300');
+
+        const filter = btn.dataset.filter;
+        tourCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Tour details data (Dummy)
+    const tourDetails = {
+      taxua: {
+        badge: '1泊2日 / OVERNIGHT EXPEDITION',
+        title: '天空の尾根「恐竜の背」雲海ハント＆モン族の村ステイ',
+        body: `
+          <p><strong>【1日目】</strong> 06:30 ハノイ発（専用車）→ 山岳ルートを経てタースア到着 → 稜線トレッキング＆サンセット鑑賞 → モン族のゲストハウスまたは秘境ロッジ泊（郷土料理の夕食）。</p>
+          <p><strong>【2日目】</strong> 05:00 夜明け前の「恐竜の背（Sống Lưng Khủng Long）」へ移動し雲海鑑賞 → 地元市場散策 → 18:30 ハノイ帰着。</p>
+          <p class="text-xs text-slate-400 pt-2">※歩行距離や宿泊グレードは、参加者の体力や接待・社員旅行の目的に合わせて調整可能です。</p>
+        `
+      },
+      redriver: {
+        badge: '日帰り / DAY TRIP（接待・VIP対応可）',
+        title: '観光バスが行かない紅河中洲の迷宮と古民家職人訪問',
+        body: `
+          <p><strong>【スケジュール例】</strong> 08:30 ハノイ市内ホテル・オフィス発 → ローカルフェリーで紅河の中洲へ → 農村風景散策＆旬のフルーツ体験 → 築100年超の古民家で特別ランチ → 伝統漆器・陶芸の非公開工房見学 → 16:30 ハノイ帰着。</p>
+          <p class="text-xs text-slate-400 pt-2">※移動手段は快適ワゴン車・VIPリムジン・バイクから選択可能。日本からのゲスト接待にも最適です。</p>
+        `
+      },
+      bacson: {
+        badge: '1泊2日 / OVERNIGHT（社員旅行・グループ対応可）',
+        title: '陸の孤島バクソン渓谷・絶景パノラマと貸切高床式ステイ',
+        body: `
+          <p><strong>【1日目】</strong> 07:00 ハノイ発 → ランソン省バクソン渓谷へ → 伝統的な高床式木造家屋にチェックイン → 絶景展望ポイントからの夕景鑑賞 → 貸切BBQ＆懇親ディナー。</p>
+          <p><strong>【2日目】</strong> 朝霧の田園サイクリング → 渓谷の鍾乳洞・秘境水源散策 → 17:30 ハノイ帰着。</p>
+        `
+      }
+    };
+
+    function openModal(key) {
+      const data = tourDetails[key];
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-body').innerHTML = data.body;
+      document.getElementById('tour-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('tour-modal').classList.add('hidden');
+    }
+
+    // Mock form submission
+    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('form-feedback').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
